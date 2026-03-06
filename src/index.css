@@ -1,0 +1,97 @@
+@import url('https://fonts.googleapis.com/css2?family=Rajdhani:wght@400;500;600;700&family=Orbitron:wght@400;500;600;700;800;900&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 230 15% 95%;
+    --foreground: 235 40% 16%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 235 40% 16%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 235 40% 16%;
+
+    --primary: 238 40% 17%;
+    --primary-foreground: 48 97% 53%;
+
+    --secondary: 48 97% 53%;
+    --secondary-foreground: 238 40% 17%;
+
+    --muted: 230 15% 90%;
+    --muted-foreground: 230 10% 45%;
+
+    --accent: 48 97% 53%;
+    --accent-foreground: 238 40% 17%;
+
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 210 40% 98%;
+
+    --border: 230 15% 88%;
+    --input: 230 15% 88%;
+    --ring: 48 97% 53%;
+
+    --radius: 0.75rem;
+
+    --font-heading: 'Orbitron', sans-serif;
+    --font-body: 'Rajdhani', sans-serif;
+
+    --sidebar-background: 238 40% 12%;
+    --sidebar-foreground: 0 0% 95%;
+    --sidebar-primary: 48 97% 53%;
+    --sidebar-primary-foreground: 238 40% 17%;
+    --sidebar-accent: 238 40% 22%;
+    --sidebar-accent-foreground: 0 0% 95%;
+    --sidebar-border: 238 40% 25%;
+    --sidebar-ring: 48 97% 53%;
+  }
+
+  .dark {
+    --background: 238 40% 8%;
+    --foreground: 0 0% 95%;
+    --card: 238 40% 12%;
+    --card-foreground: 0 0% 95%;
+    --popover: 238 40% 12%;
+    --popover-foreground: 0 0% 95%;
+    --primary: 48 97% 53%;
+    --primary-foreground: 238 40% 17%;
+    --secondary: 238 40% 22%;
+    --secondary-foreground: 0 0% 95%;
+    --muted: 238 40% 17%;
+    --muted-foreground: 230 10% 55%;
+    --accent: 48 97% 53%;
+    --accent-foreground: 238 40% 17%;
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 210 40% 98%;
+    --border: 238 40% 22%;
+    --input: 238 40% 22%;
+    --ring: 48 97% 53%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground font-body;
+    font-family: var(--font-body);
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-heading);
+  }
+}
+
+@layer utilities {
+  .font-heading {
+    font-family: var(--font-heading);
+  }
+  .font-body {
+    font-family: var(--font-body);
+  }
+}
